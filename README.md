@@ -10,7 +10,7 @@
 ## 项目
 
 ### [arm-vision-sorting](https://github.com/starry-spark/arm-vision-sorting) · 视觉引导机械臂分拣系统
-团队项目，我负责视觉端。从零采集 4 类水果数据（约 1200 张），用 YOLOv8n-cls 在 CPU 上训 60 轮，
+团队项目，我负责视觉端。从零采集 4 类水果数据（274 张），用 YOLOv8n-cls 在 CPU 上训 60 轮，
 再用 OpenCV 接 USB 摄像头做 640×480 实时推理，把类别和置信度交给分拣流程调用。
 
 `PyTorch` `YOLOv8` `OpenCV`
